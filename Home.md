@@ -1,4 +1,4 @@
-# Connect ASAP: Beyond Networking
+# Connect ASAP: Professional Networking, Personalized
 
 In the evolving landscape of social and professional networking, Connect ASAP emerges as a unique platform that elegantly blends the personal connection aspect with the professional credibility. Designed specifically for professionals, Connect ASAP facilitates meaningful interactions that transcend the superficial, fostering connections that are both personally enriching and professionally beneficial.
 
